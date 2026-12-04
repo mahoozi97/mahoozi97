@@ -1,8 +1,8 @@
 # Hi, I’m Ali
 
-### Software Engineer | Backend Developer
+### Software Engineer | Full-Stack, iOS & QA
 
-I’m a software engineer, specializing in backend architecture and server-side logic. I enjoy combining technical skills with creativity to create clean, user-focused solutions.
+I’m a software engineer passionate about building full-stack web applications, native iOS apps, and automated test suites. Always learning and improving, I focus on writing clean code to deliver practical, user-centered solutions.
 
 ---
 
